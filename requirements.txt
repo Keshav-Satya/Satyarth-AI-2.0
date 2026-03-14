@@ -1,0 +1,9 @@
+crewai
+langchain-community
+litellm
+duckduckgo-search
+streamlit
+streamlit-autorefresh
+feedparser
+google-generativeai
+Pillow
